@@ -14,7 +14,7 @@ BRANDS = [
     ("mundial", "Mundial Prime", "mundial.png", "https://www.mundialprime.com.br/", "mundial.pdf"),
     ("lamesa", "Lamesa", "lamesa.png", "https://www.lamesa.com.br/", "lamesa.pdf"),
     ("odem", "Odem", "odem.png", "https://odem.com.br/", "odem.pdf"),
-    ("saga", "Saga Metais", "saga.png", "https://sagametais.com.br/sobreaempresa/", "saga.pdf"),
+    ("saga", "Saga Metais", "saga.png", "https://sagametais.com.br/saga-metais/", "saga.pdf"),
     ("botafogo", "Botafogo", "botafogo.png", "https://www.lojabtf.com.br/", "botafogo.pdf"),
     ("jlobato", "J. Lobato", "jlobato-nova.png", "https://www.jlobato.com.br/", "jlobato.pdf"),
 ]
