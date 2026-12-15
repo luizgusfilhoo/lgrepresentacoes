@@ -156,11 +156,21 @@
           }
         });
 
-        el.querySelector('[data-map-locate]')?.addEventListener('click', () => {
-          if (!navigator.geolocation) {
-            announce('Seu navegador não oferece acesso à localização.');
-            return;
+        const locate = el.querySelector('[data-map-locate]');
+        if (locate) {
+          locate.hidden = true;
+          const policy = document.permissionsPolicy || document.featurePolicy;
+          if (onlinePage && navigator.geolocation && policy?.allowsFeature?.('geolocation') !== false) {
+            if (navigator.permissions?.query) {
+              navigator.permissions.query({ name: 'geolocation' }).then(permission => {
+                locate.hidden = permission.state === 'denied';
+              }).catch(() => { locate.hidden = false; });
+            } else {
+              locate.hidden = false;
+            }
           }
+        }
+        locate?.addEventListener('click', () => {
           announce('Aguardando sua permissão de localização…');
           navigator.geolocation.getCurrentPosition(position => {
             const point = [position.coords.latitude, position.coords.longitude];
@@ -168,7 +178,7 @@
             resultMarker = L.circleMarker(point, { radius: 7, color: '#829bd2', weight: 3, fillColor: '#101d90', fillOpacity: 1 }).addTo(map);
             map.flyTo(point, 10, { duration: reducedMotion ? 0 : .25, animate: !reducedMotion });
             announce('Sua localização está indicada no mapa.');
-          }, () => announce('Não foi possível acessar sua localização. Verifique a permissão do navegador.'), { timeout: 9000 });
+          }, () => announce('Não foi possível acessar sua localização. Você pode buscar uma cidade no mapa.'), { timeout: 9000 });
         });
 
         map.on('click', event => {
