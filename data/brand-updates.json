@@ -255,30 +255,30 @@
       "mediaAlt": "Hastes de aterramento de cobre J. Lobato"
     },
     {
-      "id": "atlas-84e24afaa495",
+      "id": "atlas-10a99aa99ee2",
+      "brandId": "atlas",
+      "title": "Assento sanit pp premium oval",
+      "summary": "Conheça o item destacado na linha de lançamentos Atlas. Consulte medidas, versões e indicação de uso no site da indústria.",
+      "kind": "launch",
+      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-home/assentos-sanitarios/at4163",
+      "checkedAt": "2026-12-16",
+      "publishedAt": null,
+      "origin": "automatic",
+      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2Fl42IEuaW8DNFUEHaLvKSe9rC2WtAMmgYcT1Yfmht.png&w=640&q=100",
+      "mediaPath": "assets/novidades/atlas-5261d4c22fb0b1fe.png"
+    },
+    {
+      "id": "atlas-66adcf7b336b",
       "brandId": "atlas",
       "title": "Numero 3d para casa adesivo acm",
       "summary": "Conheça o item destacado na linha de lançamentos Atlas. Consulte medidas, versões e indicação de uso no site da indústria.",
       "kind": "launch",
-      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-home/decoracao-de-ambientes/at4001",
+      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-home/decoracao-de-ambientes/at4000",
       "checkedAt": "2026-12-16",
       "publishedAt": null,
       "origin": "automatic",
-      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FrG3i1qbt45NPn8PUucKWK9cCsrs56UDehv3NXnCQ.png&w=640&q=100",
-      "mediaPath": "assets/novidades/atlas-47a3a080cd80b46d.png"
-    },
-    {
-      "id": "atlas-d78449b6ff1f",
-      "brandId": "atlas",
-      "title": "Engate flexivel metalico inox",
-      "summary": "Conheça o item destacado na linha de lançamentos Atlas. Consulte medidas, versões e indicação de uso no site da indústria.",
-      "kind": "launch",
-      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-home/hidrossanitarios/at721",
-      "checkedAt": "2026-12-16",
-      "publishedAt": null,
-      "origin": "automatic",
-      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FmcEptc8G8tUypQcHZCZqSwihg41km4C3bh9TrBPn.png&w=640&q=100",
-      "mediaPath": "assets/novidades/atlas-0ae64fe7de35477d.png"
+      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FeaAWHuwhIvLZRV7ygzzwfdFdHJIWJ0vNnippvkqn.png&w=640&q=100",
+      "mediaPath": "assets/novidades/atlas-bc9218d8dadf303d.png"
     },
     {
       "id": "mundial-05da7eff6427",
