@@ -255,30 +255,30 @@
       "mediaAlt": "Hastes de aterramento de cobre J. Lobato"
     },
     {
-      "id": "atlas-caba3f138162",
+      "id": "atlas-ec56f022a0c1",
       "brandId": "atlas",
-      "title": "Fita crepe imobiliaria",
+      "title": "Soprador termico 1500w/127v",
       "summary": "Conheça o item destacado na linha de lançamentos Atlas. Consulte medidas, versões e indicação de uso no site da indústria.",
       "kind": "launch",
-      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-painting/fitas-adesivas/at220",
-      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-powertech/sopradores-1/at1791",
+      "checkedAt": "2026-12-19",
       "publishedAt": null,
       "origin": "automatic",
-      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FPtFmrS18qKNe3crTlRSLRTHCgvUEhpoq9DOiaZmF.jpg&w=640&q=100",
-      "mediaPath": "assets/novidades/atlas-ede34fbb21d81de5.jpg"
+      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FfkW602PMxDeC3Vfh59uVv6fhPr4i3oSi4nH1zzIL.png&w=640&q=100",
+      "mediaPath": "assets/novidades/atlas-fdb30db417401dd4.png"
     },
     {
-      "id": "atlas-2ff9ab2b93a2",
+      "id": "atlas-68e8f46a214e",
       "brandId": "atlas",
-      "title": "Nivelador para ceramica plastico 1mm",
+      "title": "Disco abrasivo ceramico telado 150 g800",
       "summary": "Conheça o item destacado na linha de lançamentos Atlas. Consulte medidas, versões e indicação de uso no site da indústria.",
       "kind": "launch",
-      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-painting/assentamento-ceramico/at53",
-      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://site.atlas.com.br/pt/produtos/atlas-painting/discos-lixas-abrasivos-e-acessorios/at33",
+      "checkedAt": "2026-12-19",
       "publishedAt": null,
       "origin": "automatic",
-      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FPRzbB0NODg5uGbiawOMu2wIv1ekhU2PjaDoFiGBI.png&w=640&q=100",
-      "mediaPath": "assets/novidades/atlas-2344ab9f14f0a722.png"
+      "mediaUrl": "https://site.atlas.com.br/_next/image?url=https%3A%2F%2Fapi.atlas.com.br%2Fstorage%2Fgeneral-files%2Fproducts%2FNJxYMEyHIAIOJsfTMSwH9xw97tSrIdMS4rCkvFbW.png&w=640&q=100",
+      "mediaPath": "assets/novidades/atlas-a8211b6374a09b8d.png"
     },
     {
       "id": "mundial-05da7eff6427",
@@ -287,11 +287,11 @@
       "summary": "Produto presente na coleção de lançamentos Mundial Prime. Veja aplicações e instruções para orientar a escolha do seu cliente.",
       "kind": "launch",
       "sourceUrl": "https://www.mundialprime.com.br/products/kit-2-removedores-de-tinta-spray-mundial-prime-350ml",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "publishedAt": null,
       "origin": "automatic",
       "mediaUrl": "https://www.mundialprime.com.br/cdn/shop/files/d8b66db6808e81046d2ed18d32617ba6.jpg?v=1796753660&width=800",
-      "mediaPath": "assets/novidades/mundial-d13869e9a650fbe5.jpg"
+      "mediaPath": "assets/novidades/mundial-b809930cdd62258e.jpg"
     },
     {
       "id": "mundial-4e4faa40a0c5",
@@ -300,7 +300,7 @@
       "summary": "Produto presente na coleção de lançamentos Mundial Prime. Veja aplicações e instruções para orientar a escolha do seu cliente.",
       "kind": "launch",
       "sourceUrl": "https://www.mundialprime.com.br/products/kit-3-removedores-de-tinta-spray-mundial-prime-350ml",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "publishedAt": null,
       "origin": "automatic",
       "mediaUrl": "https://www.mundialprime.com.br/cdn/shop/files/32d10ced863031c6fbcbcfa5bb238816.jpg?v=1796753657&width=800",
@@ -313,7 +313,7 @@
       "summary": "Item apresentado entre os lançamentos Botafogo. Confira dimensões e compatibilidade para escolher a opção adequada à aplicação.",
       "kind": "launch",
       "sourceUrl": "https://www.lojabtf.com.br/42ukcw0g4-caixa-termica-26l-botafogo-de-futebol-e-regatas",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "publishedAt": null,
       "origin": "automatic",
       "mediaUrl": "https://cdn.awsli.com.br/300x300/2541/2541987/produto/404454638/37d60afae827421b8d51ec95eb432ce0-jtiqmner0o.jpg",
@@ -326,7 +326,7 @@
       "summary": "Item apresentado entre os lançamentos Botafogo. Confira dimensões e compatibilidade para escolher a opção adequada à aplicação.",
       "kind": "launch",
       "sourceUrl": "https://www.lojabtf.com.br/cksc6a2uj-guarda-sol-80x08-160m-pvcaluminio-",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "publishedAt": null,
       "origin": "automatic",
       "mediaUrl": "https://cdn.awsli.com.br/300x300/2541/2541987/produto/404454552/6dcf4cb0749f46168b0b9d766a6a866e-7q6zp15koy.jpg",
